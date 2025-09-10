@@ -42,7 +42,3 @@ Variables:
 - datarium (dataset)  
 - corrplot (correlation visualization)  
 - Base R statistical functions and plotting
-
-## Notes 📌
-- Reproducible analysis with clear steps for EDA, modeling, and validation.  
-- Use confidence intervals to quantify prediction uncertainty.
